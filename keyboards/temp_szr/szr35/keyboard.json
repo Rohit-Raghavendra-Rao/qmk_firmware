@@ -1,0 +1,180 @@
+{
+    "manufacturer": "szrkbd",
+    "keyboard_name": "szr35",
+    "maintainer": "szrkbd",
+    "bootloader": "stm32-dfu",
+    "debounce": 5,
+    "diode_direction": "COL2ROW",
+    "dynamic_keymap": {
+        "layer_count": 10
+    },
+    "features": {
+        "bootmagic": true,
+        "encoder": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true,
+        "oled": false,
+        "rgb_matrix": true,
+        "rgblight": false,
+        "caps_word": true
+    },
+    "caps_word": {
+        "both_shifts_turns_on": true,
+        "invert_on_shift": true
+    },
+    "matrix_pins": {
+        "direct": [
+            ["B4", "B0", "B1", "B12", "B13"],
+            ["B5", "C5", "B2", "B14", "B15"],
+            ["B3", "C4", "B10", "C9", "C11"],
+            ["NO_PIN", "NO_PIN", "A1", "C14", "C12"]
+        ]
+    },
+    "processor": "STM32F401",
+    "rgb_matrix": {
+        "animations": {
+            "cycle_pinwheel": true,
+            "rainbow_beacon": true,
+            "rainbow_moving_chevron": true,
+            "rainbow_pinwheels": true,
+            "flower_blooming": true,
+            "hue_pendulum": true,
+            "riverflow": true,
+            "cycle_all": true,
+            "jellybean_raindrops": true
+        },
+        "driver": "ws2812",
+        "layout": [
+            {"matrix": [0, 0], "x": 0, "y": 15, "flags": 4},
+            {"matrix": [0, 1], "x": 24, "y": 15, "flags": 4},
+            {"matrix": [0, 2], "x": 48, "y": 15, "flags": 4},
+            {"matrix": [0, 3], "x": 72, "y": 15, "flags": 4},
+            {"matrix": [0, 4], "x": 96, "y": 15, "flags": 4},
+            {"matrix": [4, 0], "x": 0, "y": 30, "flags": 4},
+            {"matrix": [4, 1], "x": 24, "y": 30, "flags": 4},
+            {"matrix": [4, 2], "x": 48, "y": 30, "flags": 4},
+            {"matrix": [4, 3], "x": 72, "y": 30, "flags": 4},
+            {"matrix": [4, 4], "x": 96, "y": 30, "flags": 4},
+            {"matrix": [1, 0], "x": 0, "y": 45, "flags": 4},
+            {"matrix": [1, 1], "x": 24, "y": 45, "flags": 4},
+            {"matrix": [1, 2], "x": 48, "y": 45, "flags": 4},
+            {"matrix": [1, 3], "x": 72, "y": 45, "flags": 4},
+            {"matrix": [1, 4], "x": 96, "y": 45, "flags": 4},
+            {"matrix": [5, 0], "x": 48, "y": 63, "flags": 4},
+            {"matrix": [5, 1], "x": 72, "y": 63, "flags": 4},
+            {"matrix": [5, 2], "x": 96, "y": 63, "flags": 4},
+            {"matrix": [5, 3], "x": 120, "y": 15, "flags": 4},
+            {"matrix": [5, 4], "x": 144, "y": 15, "flags": 4},
+            {"matrix": [2, 0], "x": 168, "y": 15, "flags": 4},
+            {"matrix": [2, 1], "x": 192, "y": 15, "flags": 4},
+            {"matrix": [2, 2], "x": 223, "y": 15, "flags": 4},
+            {"matrix": [2, 3], "x": 120, "y": 30, "flags": 4},
+            {"matrix": [2, 4], "x": 144, "y": 30, "flags": 4},
+            {"matrix": [6, 0], "x": 168, "y": 30, "flags": 4},
+            {"matrix": [6, 1], "x": 192, "y": 30, "flags": 4},
+            {"matrix": [6, 2], "x": 223, "y": 30, "flags": 4},
+            {"matrix": [6, 3], "x": 120, "y": 45, "flags": 4},
+            {"matrix": [6, 4], "x": 144, "y": 45, "flags": 4},
+            {"matrix": [3, 2], "x": 168, "y": 45, "flags": 4},
+            {"matrix": [3, 3], "x": 192, "y": 45, "flags": 4},
+            {"matrix": [3, 4], "x": 223, "y": 45, "flags": 4},
+            {"matrix": [7, 0], "x": 120, "y": 63, "flags": 4},
+            {"matrix": [7, 1], "x": 144, "y": 63, "flags": 4},
+            {"matrix": [7, 2], "x": 168, "y": 63, "flags": 4}
+        ],
+        "max_brightness": 50,
+        "split": true,
+        "split_count": [18, 18]
+    },
+    "split": {
+        "bootmagic": {
+            "matrix": [4, 4]
+        },
+        "enabled": true,
+        "handedness": {
+            "pin": "C7"
+        },
+        "matrix_pins": {
+            "right": {
+                "direct": [
+                    ["B2", "B10", "C10", "C11", "B6"],
+                    ["B0", "B1", "C12", "D2", "B7"],
+                    ["C5", "B12", "B3", "B4", "B5"],
+                    ["C4", "A1", "C13", "NO_PIN", "NO_PIN"]
+                ]
+            }
+        },
+        "serial": {
+            "driver": "usart"
+        },
+        "transport": {
+            "protocol": "serial",
+            "sync": {
+                "modifiers": true
+            },
+            "watchdog": true,
+            "watchdog_timeout": 3000
+        },
+        "usb_detect": {
+            "enabled": true,
+            "polling_interval": 10
+        }
+    },
+    "tapping": {
+        "toggle": 1
+    },
+    "url": "https://github.com/foostan/crkbd",
+    "usb": {
+        "device_version": "0.0.1",
+        "pid": "0x45D4",
+        "polling_interval": 1,
+        "vid": "0x3601"
+    },
+    "ws2812": {
+        "driver": "pwm",
+        "pin": "A7"
+    },
+    "layouts": {
+        "LAYOUT_split_3x5_3": {
+            "layout": [
+                {"label": "L00", "matrix": [0, 0], "x": 0, "y": 0.3},
+                {"label": "L01", "matrix": [0, 1], "x": 1, "y": 0.1},
+                {"label": "L02", "matrix": [0, 2], "x": 2, "y": 0},
+                {"label": "L03", "matrix": [0, 3], "x": 3, "y": 0.1},
+                {"label": "L04", "matrix": [0, 4], "x": 4, "y": 0.2},
+                {"label": "R40", "matrix": [4, 0], "x": 8, "y": 0.2},
+                {"label": "R41", "matrix": [4, 1], "x": 9, "y": 0.1},
+                {"label": "R42", "matrix": [4, 2], "x": 10, "y": 0},
+                {"label": "R43", "matrix": [4, 3], "x": 11, "y": 0.1},
+                {"label": "R44", "matrix": [4, 4], "x": 12, "y": 0.3},
+                {"label": "L10", "matrix": [1, 0], "x": 0, "y": 1.3},
+                {"label": "L11", "matrix": [1, 1], "x": 1, "y": 1.1},
+                {"label": "L12", "matrix": [1, 2], "x": 2, "y": 1},
+                {"label": "L13", "matrix": [1, 3], "x": 3, "y": 1.1},
+                {"label": "L14", "matrix": [1, 4], "x": 4, "y": 1.2},
+                {"label": "R50", "matrix": [5, 0], "x": 8, "y": 1.2},
+                {"label": "R51", "matrix": [5, 1], "x": 9, "y": 1.1},
+                {"label": "R52", "matrix": [5, 2], "x": 10, "y": 1},
+                {"label": "R53", "matrix": [5, 3], "x": 11, "y": 1.1},
+                {"label": "R54", "matrix": [5, 4], "x": 12, "y": 1.3},
+                {"label": "L20", "matrix": [2, 0], "x": 0, "y": 2.3},
+                {"label": "L21", "matrix": [2, 1], "x": 1, "y": 2.1},
+                {"label": "L22", "matrix": [2, 2], "x": 2, "y": 2},
+                {"label": "L23", "matrix": [2, 3], "x": 3, "y": 2.1},
+                {"label": "L24", "matrix": [2, 4], "x": 4, "y": 2.2},
+                {"label": "R60", "matrix": [6, 0], "x": 8, "y": 2.2},
+                {"label": "R61", "matrix": [6, 1], "x": 9, "y": 2.1},
+                {"label": "R62", "matrix": [6, 2], "x": 10, "y": 2},
+                {"label": "R63", "matrix": [6, 3], "x": 11, "y": 2.1},
+                {"label": "R64", "matrix": [6, 4], "x": 12, "y": 2.3},
+                {"label": "L32", "matrix": [3, 2], "x": 3, "y": 3.7},
+                {"label": "L33", "matrix": [3, 3], "x": 4, "y": 3.7},
+                {"label": "L34", "matrix": [3, 4], "x": 5, "y": 3.2, "h": 1.5},
+                {"label": "R70", "matrix": [7, 0], "x": 7, "y": 3.2, "h": 1.5},
+                {"label": "R71", "matrix": [7, 1], "x": 8, "y": 3.7},
+                {"label": "R72", "matrix": [7, 2], "x": 9, "y": 3.7}
+            ]
+        }
+    }
+}
