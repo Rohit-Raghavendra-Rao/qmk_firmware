@@ -216,7 +216,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 ),
 
 //    ┌──────┬──────┬──────┬─────────┬──────┐   ┌────────────────┬──────┬─────────┬──────┬──────┐
-//    │ bRIU │ bRID │ sCRL │ UC_NEXT │ pscr │   │      paus      │ ins  │   nUM   │ volu │ vold │
+//    │ bRID │ bRIU │ sCRL │ UC_NEXT │ pscr │   │      paus      │ ins  │   nUM   │ vold │ volu │
 //    ├──────┼──────┼──────┼─────────┼──────┤   ├────────────────┼──────┼─────────┼──────┼──────┤
 //    │  no  │  no  │  no  │   no    │ del  │   │ www_favourites │ lsft │  lctl   │ lgui │ lalt │
 //    ├──────┼──────┼──────┼─────────┼──────┤   ├────────────────┼──────┼─────────┼──────┼──────┤
@@ -225,7 +225,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 //                  │  no  │   no    │  no  │   │       no       │  no  │ SPE_LAY │
 //                  └──────┴─────────┴──────┘   └────────────────┴──────┴─────────┘
 [_SPEC] = LAYOUT_split_3x5_3(
-  KC_BRIU , KC_BRID , KC_SCRL , UC_NEXT , KC_PSCR ,     KC_PAUS , KC_INS  , KC_NUM  , KC_VOLU , KC_VOLD,
+  KC_BRID , KC_BRIU , KC_SCRL , UC_NEXT , KC_PSCR ,     KC_PAUS , KC_INS  , KC_NUM  , KC_VOLD , KC_VOLU,
   KC_NO   , KC_NO   , KC_NO   , KC_NO   , KC_DEL  ,     KC_WFAV , KC_LSFT , KC_LCTL , KC_LGUI , KC_LALT,
   KC_SPC  , KC_ENT  , KC_ESC  , QK_LEAD , KC_BSPC ,     KC_NO   , KC_NO   , KC_NO   , KC_NO   , KC_NO  ,
                       KC_NO   , KC_NO   , KC_NO   ,     KC_NO   , KC_NO   , SPE_LAY
